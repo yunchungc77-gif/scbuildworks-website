@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SC Buildworks — Solid Craftsmanship, Superior Construction</title>
+    <meta name="description" content="SC Buildworks Pty Ltd — Brisbane's trusted builder for residential renovations, bathroom remodels, and commercial shop fit-outs. Quality craftsmanship on the Gold Coast and South East Queensland.">
+    <meta name="keywords" content="builder brisbane, renovation gold coast, shop fit-out queensland, bathroom renovation, commercial construction, SC Buildworks">
+    <meta property="og:title" content="SC Buildworks — Solid Craftsmanship, Superior Construction">
+    <meta property="og:description" content="Brisbane's trusted builder for residential renovations and commercial shop fit-outs.">
+    <meta property="og:image" content="/images/brand/logo.png">
+    <link rel="icon" type="image/png" href="/images/brand/logo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="nav-logo">
+                <img src="/images/brand/logo.png" alt="SC Buildworks Logo" class="logo-img">
+            </a>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#bathroom-estimate">Bathroom Estimate</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact" class="btn btn-nav">Get a Quote</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <h1 class="hero-title">SC Buildworks</h1>
+            <p class="hero-tagline">Solid Craftsmanship. Superior Construction.</p>
+            <p class="hero-subtitle">Brisbane-based builders specialising in residential renovations, bathroom remodels and commercial fit-outs across South East Queensland.</p>
+            <div class="hero-cta">
+                <a href="#contact" class="btn btn-primary btn-lg">Get a Free Quote</a>
+                <a href="#projects" class="btn btn-outline btn-lg">View Our Work</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="section" id="services">
+        <div class="container">
+            <h2 class="section-title">What We Do</h2>
+            <p class="section-subtitle">From concept to completion, we deliver quality builds that stand the test of time.</p>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">🏠</div>
+                    <h3>Residential Renovations</h3>
+                    <p>Complete home transformations — bathrooms, kitchens, extensions, and full-house renovations. We breathe new life into your living spaces.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🏪</div>
+                    <h3>Commercial Shop Fit-Outs</h3>
+                    <p>Retail, hospitality, and office fit-outs designed to attract customers and maximise your space. From cafés to retail stores.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🔨</div>
+                    <h3>Carpentry & Joinery</h3>
+                    <p>Custom cabinetry, timber framing, decking, and bespoke joinery. Precision woodwork by qualified carpenters.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🏗️</div>
+                    <h3>Steel & Structural Work</h3>
+                    <p>Steel framing, structural modifications, and reinforcement work. We handle the heavy lifting so your project stands strong.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🚿</div>
+                    <h3>Bathroom Remodels</h3>
+                    <p>Full bathroom renovations including waterproofing, tiling, plumbing, and premium fixtures. Luxury finishes at fair prices.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">📋</div>
+                    <h3>Project Management</h3>
+                    <p>End-to-end coordination of trades — plumbing, electrical, HVAC, painting, tiling. One point of contact, zero headaches.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bathroom Estimate Section -->
+    <section class="section section-dark" id="bathroom-estimate">
+        <div class="container">
+            <h2 class="section-title">Bathroom Renovation Instant Estimate</h2>
+            <p class="section-subtitle">Answer a few questions about your bathroom and get an instant budget estimate range. Final pricing will be confirmed after a site inspection.</p>
+            <div class="estimate-grid">
+                <div class="estimate-intro">
+                    <h3>How it works</h3>
+                    <p>We use typical construction allowances and provisional sums based on bathroom size, level, fixtures and complexity. This tool gives you a realistic budget range, not a fixed quote.</p>
+                    <ul>
+                        <li>Based on typical bathrooms in Brisbane / Gold Coast homes</li>
+                        <li>Includes demolition, waterproofing, tiling and standard fixtures</li>
+                        <li>Excludes unexpected issues like structural repairs or pest treatment</li>
+                    </ul>
+                    <p class="estimate-note">For an accurate quotation, we always recommend a site visit and review of your existing bathroom condition.</p>
+                </div>
+                <div class="estimate-card">
+                    <form id="bathroomEstimateForm" class="estimate-form">
+                        <h3>Your Bathroom</h3>
+                        <div class="estimate-group">
+                            <label>Bathroom size (m)</label>
+                            <div class="estimate-row">
+                                <div>
+                                    <span class="field-label">Length</span>
+                                    <input type="number" step="0.1" min="1" id="length" required>
+                                </div>
+                                <div>
+                                    <span class="field-label">Width</span>
+                                    <input type="number" step="0.1" min="1" id="width" required>
+                                </div>
+                                <div>
+                                    <span class="field-label">Height</span>
+                                    <input type="number" step="0.1" min="2" id="height" placeholder="2.4">
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="estimate-group">
+                            <label for="siteAddress">Site address</label>
+                            <input type="text" id="siteAddress" placeholder="Street address" required>
+                        </div>
+                        <div class="estimate-row estimate-row-narrow">
+                            <div class="estimate-group">
+                                <label for="postcode">Postcode</label>
+                                <input type="text" id="postcode" placeholder="e.g. 4000" required>
+                            </div>
+                            <div class="estimate-group">
+                                <label for="preferredStart">Preferred start timeframe</label>
+                                <select id="preferredStart">
+                                    <option value="flexible">Flexible</option>
+                                    <option value="0-3">Within 0–3 months</option>
+                                    <option value="3-6">Within 3–6 months</option>
+                                    <option value="6+">6+ months</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="estimate-group">
+                            <label for="floorLevel">Floor level</label>
+                            <select id="floorLevel" required>
+                                <option value="ground">Ground floor</option>
+                                <option value="second">Second floor / above</option>
+                            </select>
+                        </div>
+
+                        <div class="estimate-group">
+                            <label>Layout</label>
+                            <div class="estimate-row toggle-row">
+                                <label><input type="radio" name="keepLayout" value="yes" checked> Keep existing layout</label>
+                                <label><input type="radio" name="keepLayout" value="no"> Change layout</label>
+                            </div>
+                        </div>
+
+                        <div class="estimate-group">
+                            <label>Fixtures to replace</label>
+                            <div class="estimate-grid-small">
+                                <label><input type="checkbox" id="replaceToilet" checked> Toilet</label>
+                                <label><input type="checkbox" id="replaceBathtub"> Bathtub</label>
+                                <label><input type="checkbox" id="replaceShowerScreen" checked> Shower screen</label>
+                                <label><input type="checkbox" id="replaceVanity" checked> Vanity</label>
+                                <label><input type="checkbox" id="replaceMirrorCabinet"> Mirror cabinet</label>
+                                <label><input type="checkbox" id="replaceTapware" checked> Tapware set</label>
+                            </div>
+                            <div class="estimate-grid-small estimate-note-row">
+                                <label><input type="checkbox" id="clientSuppliesFixtures"> Client will supply main fixtures (toilet, vanity, tapware, shower screen)</label>
+                            </div>
+                        </div>
+
+                        <div class="estimate-group">
+                            <label>Tiling & details</label>
+                            <div class="estimate-grid-small">
+                                <label><input type="checkbox" id="tilesFullHeight" checked> Wall tiles to ceiling</label>
+                                <label><input type="checkbox" id="windowTiling"> Window reveal tiled</label>
+                                <label><input type="checkbox" id="recessedNiche"> Recessed shower niche</label>
+                            </div>
+                        </div>
+
+                        <div class="estimate-group">
+                            <label>Electrical & ventilation</label>
+                            <div class="estimate-grid-small">
+                                <label><input type="checkbox" id="replaceLights" checked> New lights</label>
+                                <label><input type="checkbox" id="replaceExhaustFan" checked> New exhaust fan</label>
+                                <label><input type="checkbox" id="replaceHeatLamp"> Heat lamp</label>
+                            </div>
+                        </div>
+
+                        <div class="estimate-group">
+                            <label>Existing issues</label>
+                            <div class="estimate-grid-small">
+                                <label><input type="checkbox" id="suspectLeak"> I suspect leaks / waterproofing issues</label>
+                                <label><input type="checkbox" id="suspectTermite"> I suspect termite damage</label>
+                                <label><input type="checkbox" id="knownStructural"> I am aware of existing structural / rot issues</label>
+                            </div>
+                        </div>
+
+                        <h3>Your Details</h3>
+                        <div class="estimate-group">
+                            <label for="clientName">Name</label>
+                            <input type="text" id="clientName" placeholder="Your full name" required>
+                        </div>
+                        <div class="estimate-row estimate-row-narrow">
+                            <div class="estimate-group">
+                                <label for="clientEmail">Email</label>
+                                <input type="email" id="clientEmail" placeholder="you@example.com" required>
+                            </div>
+                            <div class="estimate-group">
+                                <label for="clientPhone">Phone</label>
+                                <input type="tel" id="clientPhone" placeholder="Mobile number" required>
+                            </div>
+                        </div>
+
+                        <div class="estimate-group">
+                            <label for="additionalNotes">Additional notes</label>
+                            <textarea id="additionalNotes" rows="3" placeholder="Tell us about your existing bathroom, any special requests or constraints..."></textarea>
+                        </div>
+
+                        <div class="estimate-group">
+                            <label>Photos & plans (optional)</label>
+                            <div class="estimate-grid-small">
+                                <div>
+                                    <span class="field-label">Site photos</span>
+                                    <input type="file" id="photoUpload" multiple accept="image/*">
+                                </div>
+                                <div>
+                                    <span class="field-label">Plans / drawings</span>
+                                    <input type="file" id="planUpload" multiple accept="image/*,.pdf">
+                                </div>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-full">Calculate estimate & submit enquiry</button>
+                    </form>
+                    <div id="bathroomEstimateResult" class="estimate-result"></div>
+                    <div id="bathroomEstimateSuccess" class="estimate-success" aria-live="polite"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section section-dark" id="projects">
+        <div class="container">
+            <h2 class="section-title">Our Work</h2>
+            <p class="section-subtitle">Real projects. Real results. See what SC Buildworks can do for you.</p>
+
+            <!-- Project filters -->
+            <div class="project-filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="residential">Residential</button>
+                <button class="filter-btn" data-filter="commercial">Commercial</button>
+                <button class="filter-btn" data-filter="bathroom">Bathrooms</button>
+            </div>
+
+            <div class="projects-grid">
+                <!-- Bathroom Renovations -->
+                <div class="project-card" data-category="bathroom residential">
+                    <img src="/images/projects/05-bathroom-after-full.jpg" alt="Bathroom renovation complete" loading="lazy">
+                    <div class="project-info">
+                        <h3>Luxury Bathroom Remodel</h3>
+                        <p>Full renovation with premium tiling and modern fixtures</p>
+                    </div>
+                </div>
+                <div class="project-card" data-category="bathroom residential">
+                    <img src="/images/projects/11-bathroom-after-marble.jpg" alt="Marble bathroom" loading="lazy">
+                    <div class="project-info">
+                        <h3>Marble Finish Bathroom</h3>
+                        <p>Elegant marble tiling with floating vanity</p>
+                    </div>
+                </div>
+                <div class="project-card" data-category="bathroom residential">
+                    <img src="/images/projects/22-bathroom-oval-mirror.jpg" alt="Bathroom with oval mirror" loading="lazy">
+                    <div class="project-info">
+                        <h3>Contemporary Bathroom</h3>
+                        <p>Modern design with custom oval mirror and stone basin</p>
+                    </div>
+                </div>
+
+                <!-- Commercial - MeetFresh -->
+                <div class="project-card" data-category="commercial">
+                    <img src="/images/projects/13-meetfresh-shopfit-complete.jpg" alt="MeetFresh shop fit-out" loading="lazy">
+                    <div class="project-info">
+                        <h3>MeetFresh 鮮芋仙 — Shop Fit-Out</h3>
+                        <p>Complete commercial fit-out for dessert chain franchise</p>
+                    </div>
+                </div>
+
+                <!-- Commercial - Dawg Boys -->
+                <div class="project-card" data-category="commercial">
+                    <img src="/images/projects/18-dawgboys-storefront.jpg" alt="Dawg Boys storefront" loading="lazy">
+                    <div class="project-info">
+                        <h3>Dawg Boys — Restaurant Fit-Out</h3>
+                        <p>Full restaurant build including custom LED counter</p>
+                    </div>
+                </div>
+                <div class="project-card" data-category="commercial">
+                    <img src="/images/projects/17-dawgboys-complete.jpg" alt="Dawg Boys complete" loading="lazy">
+                    <div class="project-info">
+                        <h3>Dawg Boys — Interior Complete</h3>
+                        <p>Banquette seating, gyprock walls, and custom finishes</p>
+                    </div>
+                </div>
+
+                <!-- Residential - Deck -->
+                <div class="project-card" data-category="residential">
+                    <img src="/images/projects/27-deck-after-hardwood.jpg" alt="Hardwood deck" loading="lazy">
+                    <div class="project-info">
+                        <h3>Hardwood Deck Restoration</h3>
+                        <p>Complete deck rebuild with premium hardwood timber</p>
+                    </div>
+                </div>
+
+                <!-- Residential - Bedroom -->
+                <div class="project-card" data-category="residential">
+                    <img src="/images/projects/31-bedroom-complete.jpg" alt="Bedroom renovation" loading="lazy">
+                    <div class="project-info">
+                        <h3>Bedroom Renovation</h3>
+                        <p>Fresh paint, new flooring, and modern lighting</p>
+                    </div>
+                </div>
+
+                <!-- Construction Process -->
+                <div class="project-card" data-category="residential commercial">
+                    <img src="/images/projects/12-welding-staircase.jpg" alt="Steel staircase welding" loading="lazy">
+                    <div class="project-info">
+                        <h3>Custom Steel Fabrication</h3>
+                        <p>On-site welding and structural steel work</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section" id="about">
+        <div class="container">
+            <h2 class="section-title">About SC Buildworks</h2>
+            <div class="about-grid">
+                <div class="about-text">
+                    <p class="about-lead">We're a team of qualified builders and tradespeople delivering high-quality residential and commercial construction across South East Queensland.</p>
+                    <p>Founded by Chris Chen and Sinba Wu, SC Buildworks brings together carpentry expertise, meticulous project management, and a network of trusted subcontractors to deliver projects on time and on budget.</p>
+                    <p>From a simple bathroom remodel to a full commercial fit-out, we treat every project with the same attention to detail. Our motto says it all: <strong>Solid Craftsmanship, Superior Construction.</strong></p>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <span class="stat-number">50+</span>
+                            <span class="stat-label">Projects Completed</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">QBCC</span>
+                            <span class="stat-label">Licensed Builder</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">SEQ</span>
+                            <span class="stat-label">Service Area</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="/images/projects/30-sc-buildworks-logo.jpg" alt="SC Buildworks" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section section-dark" id="contact">
+        <div class="container">
+            <h2 class="section-title">Get in Touch</h2>
+            <p class="section-subtitle">Ready to start your project? Contact us for a free, no-obligation quote.</p>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <span class="contact-icon">📧</span>
+                        <div>
+                            <h4>Email</h4>
+                            <a href="mailto:chris@scbuildworks.com.au">chris@scbuildworks.com.au</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">📍</span>
+                        <div>
+                            <h4>Service Area</h4>
+                            <p>Brisbane, Gold Coast & South East Queensland</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">🏗️</span>
+                        <div>
+                            <h4>Licensed & Insured</h4>
+                            <p>QBCC Licensed Builder</p>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm" method="POST" novalidate>
+                    <input type="text" name="name" placeholder="Your Name" required>
+                    <input type="email" name="email" placeholder="Your Email" required>
+                    <input type="tel" name="phone" placeholder="Phone Number">
+                    <select name="service">
+                        <option value="">Select Service</option>
+                        <option value="residential">Residential Renovation</option>
+                        <option value="commercial">Commercial Fit-Out</option>
+                        <option value="bathroom">Bathroom Remodel</option>
+                        <option value="carpentry">Carpentry & Joinery</option>
+                        <option value="other">Other</option>
+                    </select>
+                    <textarea name="message" rows="4" placeholder="Tell us about your project..."></textarea>
+                    <button type="submit" class="btn btn-primary btn-lg btn-full">Send Enquiry</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <img src="/images/brand/logo.png" alt="SC Buildworks" class="footer-logo">
+                    <p>Solid Craftsmanship. Superior Construction.</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#home">Home</a>
+                    <a href="#services">Services</a>
+                    <a href="#projects">Projects</a>
+                    <a href="#about">About</a>
+                    <a href="#contact">Contact</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 SC Buildworks Pty Ltd. All rights reserved. | ABN registered | QBCC Licensed</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="/js/main.js"></script>
+</body>
+</html>
