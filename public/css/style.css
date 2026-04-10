@@ -1561,8 +1561,8 @@ body {
 @media (max-width: 768px) {
     /* Navbar */
     .nav-toggle { display: flex; }
-    .logo-img { height: 88px; }
-    .navbar.scrolled .logo-img { height: 72px; }
+    .logo-img { height: 72px; }
+    .navbar.scrolled .logo-img { height: 60px; }
     .navbar { padding: 10px 0; }
 
     .nav-links {
@@ -1583,7 +1583,7 @@ body {
     /* Hero */
     .hero {
         min-height: auto;
-        padding: 90px 0 48px;
+        padding: 120px 0 48px;
     }
     .hero-content {
         padding: 20px;
