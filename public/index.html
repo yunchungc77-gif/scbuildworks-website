@@ -676,5 +676,33 @@
     </footer>
 
     <script src="/js/main.js"></script>
+
+    <!-- Site Access Gate -->
+    <div id="access-gate" style="display:none;position:fixed;inset:0;z-index:99999;background:#0d1b2a;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:20px;">
+        <img src="/images/brand/logo-nav-clean.png" alt="SC Buildworks" style="height:90px;margin-bottom:8px;">
+        <p style="color:#c9a227;font-family:sans-serif;font-size:0.85rem;letter-spacing:2px;text-transform:uppercase;">Preview Access Required</p>
+        <input id="gate-input" type="password" placeholder="Enter password" style="padding:12px 20px;border-radius:8px;border:1px solid #c9a227;background:#1a2a40;color:#fff;font-size:1rem;width:220px;outline:none;text-align:center;" onkeydown="if(event.key==='Enter')checkGate()">
+        <button onclick="checkGate()" style="padding:12px 28px;background:#c9a227;color:#0d1b2a;border:none;border-radius:8px;font-weight:700;font-size:0.95rem;cursor:pointer;">Enter</button>
+        <p id="gate-error" style="color:#ff6b6b;font-size:0.85rem;display:none;">Incorrect password</p>
+    </div>
+    <script>
+        (function(){
+            var gate = document.getElementById('access-gate');
+            if(sessionStorage.getItem('sc_access')==='ok'){gate.style.display='none';return;}
+            gate.style.display='flex';
+            document.body.style.overflow='hidden';
+        })();
+        function checkGate(){
+            var val = document.getElementById('gate-input').value;
+            if(val==='sinba'){
+                sessionStorage.setItem('sc_access','ok');
+                document.getElementById('access-gate').style.display='none';
+                document.body.style.overflow='';
+            } else {
+                document.getElementById('gate-error').style.display='block';
+                document.getElementById('gate-input').value='';
+            }
+        }
+    </script>
 </body>
 </html>
