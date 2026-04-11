@@ -1635,10 +1635,12 @@ body {
     .estimate-intro { display: none; }
     .estimate-card { padding: 16px; }
     .estimate-card h3 { font-size: 1rem; margin-bottom: 10px; }
-    .estimate-row { grid-template-columns: 1fr 1fr; gap: 10px; }
-    .estimate-row-narrow { grid-template-columns: 1fr 1fr; gap: 10px; }
+    .estimate-row { grid-template-columns: 1fr; gap: 10px; }
+    .estimate-row-narrow { grid-template-columns: 1fr; gap: 10px; }
     .estimate-group { margin-bottom: 10px; }
     .estimate-group label { font-size: 0.82rem; margin-bottom: 4px; }
+    .estimate-group[style*="max-width"] { max-width: none !important; }
+    .toggle-row { grid-template-columns: 1fr 1fr; }
     .estimate-grid-small { gap: 6px; }
     .estimate-grid-small label { font-size: 0.8rem; }
     .estimate-note-row label { font-size: 0.78rem; }
@@ -1740,12 +1742,12 @@ body {
     display: none;
     flex-direction: column;
     gap: 6px;
-    background: rgba(15, 20, 27, 0.95);
-    backdrop-filter: blur(12px);
-    border: 1px solid rgba(200, 161, 90, 0.25);
+    background: rgba(15, 20, 27, 0.7);
+    backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
     border-radius: 12px;
     padding: 10px;
-    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.4);
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.3);
     min-width: 170px;
 }
 
