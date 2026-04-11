@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
     <title>SC Buildworks — Solid Craftsmanship, Superior Construction</title>
     <meta name="description" content="SC Buildworks — Brisbane builder specialising in bathroom renovations, kitchen renovations, landscaping, decking, fencing and commercial joinery. QBCC Licensed. Serving Brisbane, Gold Coast & South East Queensland.">
     <meta name="keywords" content="builder brisbane, bathroom renovation brisbane, kitchen renovation brisbane, decking fencing landscaping brisbane, shop fit-out queensland, commercial fitout, SC Buildworks, QBCC builder">
@@ -20,7 +20,7 @@
     <nav class="navbar" id="navbar">
         <div class="container nav-container">
             <a href="#home" class="nav-logo">
-                <img src="/images/brand/logo-nav-clean.png" alt="SC Buildworks Logo" class="logo-img">
+                <img src="/images/brand/logo.png" alt="SC Buildworks Logo" class="logo-img">
             </a>
             <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
                 <span></span><span></span><span></span>
@@ -675,11 +675,41 @@
         </div>
     </footer>
 
+    <!-- Quick Access FAB (top-right) -->
+    <div class="fab-wrapper" id="fabWrapper">
+        <button class="fab-toggle" id="fabToggle" aria-label="Quick menu">
+            <span class="fab-icon">&#9776;</span>
+            <span class="fab-close">&times;</span>
+        </button>
+        <div class="fab-menu" id="fabMenu">
+            <a href="tel:+61401390677" class="fab-item">
+                <span class="fab-item-icon">&#128222;</span>
+                <span class="fab-item-label">Call Us</span>
+            </a>
+            <a href="#contact" class="fab-item">
+                <span class="fab-item-icon">&#9993;</span>
+                <span class="fab-item-label">Get a Quote</span>
+            </a>
+            <a href="#bathroom-estimate" class="fab-item">
+                <span class="fab-item-icon">&#128178;</span>
+                <span class="fab-item-label">Estimate</span>
+            </a>
+            <a href="#projects" class="fab-item">
+                <span class="fab-item-icon">&#128247;</span>
+                <span class="fab-item-label">Our Work</span>
+            </a>
+            <a href="/gallery.html" class="fab-item">
+                <span class="fab-item-icon">&#128444;</span>
+                <span class="fab-item-label">Gallery</span>
+            </a>
+        </div>
+    </div>
+
     <script src="/js/main.js"></script>
 
     <!-- Site Access Gate -->
     <div id="access-gate" style="display:none;position:fixed;inset:0;z-index:99999;background:#0d1b2a;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:20px;">
-        <img src="/images/brand/logo-nav-clean.png" alt="SC Buildworks" style="height:90px;margin-bottom:8px;">
+        <img src="/images/brand/logo.png" alt="SC Buildworks" style="height:90px;margin-bottom:8px;">
         <p style="color:#c9a227;font-family:sans-serif;font-size:0.85rem;letter-spacing:2px;text-transform:uppercase;">Preview Access Required</p>
         <input id="gate-input" type="password" placeholder="Enter password" style="padding:12px 20px;border-radius:8px;border:1px solid #c9a227;background:#1a2a40;color:#fff;font-size:1rem;width:220px;outline:none;text-align:center;" onkeydown="if(event.key==='Enter')checkGate()">
         <button onclick="checkGate()" style="padding:12px 28px;background:#c9a227;color:#0d1b2a;border:none;border-radius:8px;font-weight:700;font-size:0.95rem;cursor:pointer;">Enter</button>
