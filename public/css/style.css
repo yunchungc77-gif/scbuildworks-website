@@ -111,6 +111,26 @@ body {
 
 .nav-links a:not(.btn):hover::after { width: 100%; }
 
+/* Language toggle */
+.lang-toggle {
+    background: rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    color: #fff;
+    font-size: 0.78rem;
+    font-weight: 600;
+    padding: 5px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: var(--transition);
+    letter-spacing: 0.5px;
+}
+
+.lang-toggle:hover {
+    background: var(--gold);
+    color: #111;
+    border-color: var(--gold);
+}
+
 .nav-toggle {
     display: none;
     flex-direction: column;
