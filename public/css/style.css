@@ -111,24 +111,27 @@ body {
 
 .nav-links a:not(.btn):hover::after { width: 100%; }
 
-/* Language toggle */
+/* Language toggle — fixed top-right */
 .lang-toggle {
-    background: rgba(255, 255, 255, 0.12);
-    border: 1px solid rgba(255, 255, 255, 0.25);
+    position: fixed;
+    top: 22px;
+    right: 70px;
+    z-index: 1100;
+    background: rgba(15, 20, 27, 0.6);
+    backdrop-filter: blur(10px);
+    border: none;
     color: #fff;
     font-size: 0.78rem;
     font-weight: 600;
-    padding: 5px 12px;
-    border-radius: 6px;
+    padding: 8px 14px;
+    border-radius: 8px;
     cursor: pointer;
     transition: var(--transition);
     letter-spacing: 0.5px;
 }
 
 .lang-toggle:hover {
-    background: var(--gold);
-    color: #111;
-    border-color: var(--gold);
+    background: rgba(15, 20, 27, 0.8);
 }
 
 .nav-toggle {
