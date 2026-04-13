@@ -55,10 +55,14 @@ const translations = {
   'svc-5-eyebrow': { en: 'Commercial', zh: '商業' },
   'svc-5-title': { en: 'Commercial Joinery & Fitout Carpentry', zh: '商業木工及裝修工程' },
   'svc-5-desc': { en: 'Joinery installation, cabinetry, tiling and carpentry works for cafés, retail tenancies and commercial spaces. We handle the trade carpentry and fitout scope — ideal as a specialist subcontractor or direct engagement.', zh: '咖啡廳、零售商舖及商業空間的木工安裝、櫥櫃、瓷磚和木工工程。我們負責專業木工和裝修範圍 — 適合作為專業分包商或直接委託。' },
-  'svc-6-eyebrow': { en: 'Maintenance', zh: '維修保養' },
-  'svc-6-title': { en: 'House Maintenance', zh: '房屋維修保養' },
-  'svc-6-desc': { en: 'On-call property maintenance for homeowners and landlords. Report an issue and we\'ll arrange prompt inspection and repair — no need to chase multiple trades. Available on a contract basis for ongoing peace of mind.', zh: '為屋主和房東提供隨叫隨到的物業維修。報告問題，我們會安排及時檢查和維修 — 不需要找多個工種。可簽訂合約，長期無憂。' },
-  'svc-6-link': { en: 'Enquire about a maintenance contract →', zh: '諮詢維修保養合約 →' },
+  'svc-6-eyebrow': { en: 'Carpentry', zh: '木工服務' },
+  'svc-6-title': { en: 'Carpentry Services for Builders', zh: '建築商木工服務' },
+  'svc-6-desc': { en: 'We provide reliable carpentry labour for builders and contractors — from wall framing, roof framing and lock-up through to fix-out, door hanging, trim and finish carpentry. Available as a subcontractor on residential and commercial builds across South East Queensland.', zh: '為建築商和承包商提供可靠的木工勞務 — 從牆體框架、屋頂框架和封閉工程，到收尾、門安裝、飾條和精細木工。可作為分包商承接昆士蘭東南部的住宅和商業建築項目。' },
+  'svc-6-link': { en: 'Enquire about carpentry rates →', zh: '諮詢木工報價 →' },
+  'svc-7-eyebrow': { en: 'Maintenance', zh: '維修保養' },
+  'svc-7-title': { en: 'House Maintenance', zh: '房屋維修保養' },
+  'svc-7-desc': { en: 'On-call property maintenance for homeowners and landlords. Report an issue and we\'ll arrange prompt inspection and repair — no need to chase multiple trades. Available on a contract basis for ongoing peace of mind.', zh: '為屋主和房東提供隨叫隨到的物業維修。報告問題，我們會安排及時檢查和維修 — 不需要找多個工種。可簽訂合約，長期無憂。' },
+  'svc-7-link': { en: 'Enquire about a maintenance contract →', zh: '諮詢維修保養合約 →' },
 
   // Estimate section
   'estimate-title': { en: 'Bathroom Renovation Instant Estimate', zh: '浴室翻新即時估價' },

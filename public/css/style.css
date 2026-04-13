@@ -111,27 +111,40 @@ body {
 
 .nav-links a:not(.btn):hover::after { width: 100%; }
 
-/* Language toggle — fixed top-right */
+/* Nav right group — lang toggle + hamburger */
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
 .lang-toggle {
-    position: fixed;
-    top: 22px;
-    right: 70px;
-    z-index: 1100;
-    background: rgba(15, 20, 27, 0.6);
-    backdrop-filter: blur(10px);
-    border: none;
+    background: transparent;
+    border: 1.5px solid rgba(255, 255, 255, 0.4);
     color: #fff;
-    font-size: 0.78rem;
+    font-size: 0.75rem;
     font-weight: 600;
-    padding: 8px 14px;
-    border-radius: 8px;
+    padding: 6px 12px;
+    border-radius: 999px;
     cursor: pointer;
     transition: var(--transition);
     letter-spacing: 0.5px;
+    white-space: nowrap;
 }
 
 .lang-toggle:hover {
-    background: rgba(15, 20, 27, 0.8);
+    background: rgba(255, 255, 255, 0.15);
+    border-color: rgba(255, 255, 255, 0.6);
+}
+
+.navbar.scrolled .lang-toggle {
+    color: var(--primary);
+    border-color: rgba(20, 24, 31, 0.25);
+}
+
+.navbar.scrolled .lang-toggle:hover {
+    background: rgba(20, 24, 31, 0.08);
+    border-color: rgba(20, 24, 31, 0.4);
 }
 
 .nav-toggle {
@@ -216,7 +229,7 @@ body {
     display: flex;
     align-items: center;
     position: relative;
-    background: url('/images/projects/file_145---ffc13214-607d-4e44-8c7c-9e3370bcc622.jpg') center/cover no-repeat;
+    background: url('/images/projects/hero-house-pool.jpg') center/cover no-repeat;
     color: #fff;
 }
 
@@ -224,8 +237,8 @@ body {
     position: absolute;
     inset: 0;
     background:
-        linear-gradient(135deg, rgba(7, 12, 24, 0.88) 0%, rgba(17, 42, 76, 0.58) 48%, rgba(7, 12, 24, 0.68) 100%),
-        radial-gradient(circle at top right, rgba(201, 162, 39, 0.18), transparent 34%);
+        linear-gradient(135deg, rgba(7, 12, 24, 0.55) 0%, rgba(17, 42, 76, 0.30) 48%, rgba(7, 12, 24, 0.40) 100%),
+        radial-gradient(circle at top right, rgba(201, 162, 39, 0.12), transparent 34%);
 }
 
 .hero-content {
@@ -233,11 +246,11 @@ body {
     z-index: 2;
     max-width: 700px;
     padding: 36px;
-    border: 1px solid rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.18);
     border-radius: 28px;
-    background: linear-gradient(180deg, rgba(7, 12, 24, 0.24), rgba(7, 12, 24, 0.4));
-    backdrop-filter: blur(8px);
-    box-shadow: 0 28px 80px rgba(0, 0, 0, 0.22);
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.12), rgba(255, 255, 255, 0.06));
+    backdrop-filter: blur(2px);
+    box-shadow: 0 28px 80px rgba(0, 0, 0, 0.15);
     overflow: hidden;
 }
 
@@ -505,6 +518,44 @@ body {
 .filter-btn:hover {
     background: var(--primary);
     color: #fff;
+}
+
+/* Category carousel layout */
+.category-row {
+    margin-bottom: 36px;
+}
+
+.category-label {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: var(--primary);
+    margin-bottom: 16px;
+    letter-spacing: -0.01em;
+}
+
+.category-carousel {
+    display: flex;
+    gap: 16px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    padding-bottom: 8px;
+    scrollbar-width: thin;
+    scrollbar-color: rgba(0,0,0,0.15) transparent;
+}
+
+.category-carousel::-webkit-scrollbar {
+    height: 4px;
+}
+
+.category-carousel::-webkit-scrollbar-thumb {
+    background: rgba(0,0,0,0.15);
+    border-radius: 4px;
+}
+
+.category-carousel .project-card {
+    flex: 0 0 280px;
+    scroll-snap-align: start;
 }
 
 .projects-grid {
@@ -1155,7 +1206,7 @@ body {
 
 /* === Pain Point Section === */
 .section-pain {
-    background: #0d1b2a;
+    background: #2a3a4a;
     color: #fff;
 }
 
@@ -1175,8 +1226,8 @@ body {
 }
 
 .pain-card {
-    background: rgba(255,255,255,0.05);
-    border: 1px solid rgba(255,255,255,0.1);
+    background: rgba(255,255,255,0.10);
+    border: 1px solid rgba(255,255,255,0.15);
     border-radius: 16px;
     padding: 32px 28px;
 }
@@ -1593,8 +1644,9 @@ body {
     /* Navbar */
     .nav-toggle { display: flex; }
     .logo-img { height: 72px; }
-    .navbar.scrolled .logo-img { height: 60px; }
-    .navbar { padding: 10px 0; }
+    .navbar.scrolled .logo-img { height: 56px; }
+    .navbar { padding: 8px 0; }
+    .nav-logo { padding: 4px 0; }
 
     .nav-links {
         position: fixed;
@@ -1680,16 +1732,15 @@ body {
     /* Hide quote-process on mobile — info is redundant */
     #quote-process { display: none; }
 
-    /* Projects — 2-col, image-first, hide description */
-    .projects-grid { grid-template-columns: 1fr 1fr; gap: 10px; }
-    .project-filters { flex-wrap: wrap; gap: 6px; }
-    .filter-btn { font-size: 0.75rem; padding: 6px 12px; }
+    /* Projects — category carousel */
+    .category-row { margin-bottom: 24px; }
+    .category-label { font-size: 0.95rem; }
+    .category-carousel .project-card { flex: 0 0 240px; }
     .project-showcase-header { grid-template-columns: 1fr; flex-direction: column; align-items: flex-start; }
     .project-card img { height: 180px; }
     .project-info { padding: 10px 10px 12px; background: linear-gradient(transparent, rgba(4,8,18,0.95)); }
-    .project-info h3 { font-size: 0.78rem; margin-bottom: 0; }
+    .project-info h3 { font-size: 0.82rem; margin-bottom: 0; }
     .project-info p { display: none; }
-    .project-badge { font-size: 0.6rem; padding: 3px 7px; margin-bottom: 4px; }
     .gallery-link-card { grid-template-columns: 1fr; flex-direction: column; align-items: flex-start; }
     .gallery-link-actions { justify-content: flex-start; flex-direction: column; width: 100%; }
     .gallery-link-actions a { width: 100%; text-align: center; }

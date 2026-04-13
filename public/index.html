@@ -22,9 +22,12 @@
             <a href="#home" class="nav-logo">
                 <img src="/images/brand/logo.png" alt="SC Buildworks Logo" class="logo-img">
             </a>
-            <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
-                <span></span><span></span><span></span>
-            </button>
+            <div class="nav-right">
+                <button class="lang-toggle" id="langToggle" aria-label="Switch language">中文</button>
+                <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
             <ul class="nav-links" id="navLinks">
                 <li><a href="#home" data-i18n="nav-home">Home</a></li>
                 <li><a href="#services" data-i18n="nav-services">Services</a></li>
@@ -147,10 +150,17 @@
                 </div>
                 <div class="service-card">
                     <div class="service-icon">06</div>
-                    <p class="service-eyebrow" data-i18n="svc-6-eyebrow">Maintenance</p>
-                    <h3 data-i18n="svc-6-title">House Maintenance</h3>
-                    <p data-i18n="svc-6-desc">On-call property maintenance for homeowners and landlords. Report an issue and we'll arrange prompt inspection and repair — no need to chase multiple trades. Available on a contract basis for ongoing peace of mind.</p>
-                    <a href="#contact" class="service-link" data-i18n="svc-6-link">Enquire about a maintenance contract →</a>
+                    <p class="service-eyebrow" data-i18n="svc-6-eyebrow">Carpentry</p>
+                    <h3 data-i18n="svc-6-title">Carpentry Services for Builders</h3>
+                    <p data-i18n="svc-6-desc">We provide reliable carpentry labour for builders and contractors — from wall framing, roof framing and lock-up through to fix-out, door hanging, trim and finish carpentry. Available as a subcontractor on residential and commercial builds across South East Queensland.</p>
+                    <a href="#contact" class="service-link" data-i18n="svc-6-link">Enquire about carpentry rates →</a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">07</div>
+                    <p class="service-eyebrow" data-i18n="svc-7-eyebrow">Maintenance</p>
+                    <h3 data-i18n="svc-7-title">House Maintenance</h3>
+                    <p data-i18n="svc-7-desc">On-call property maintenance for homeowners and landlords. Report an issue and we'll arrange prompt inspection and repair — no need to chase multiple trades. Available on a contract basis for ongoing peace of mind.</p>
+                    <a href="#contact" class="service-link" data-i18n="svc-7-link">Enquire about a maintenance contract →</a>
                 </div>
             </div>
         </div>
@@ -434,109 +444,107 @@
                 </div>
             </div>
 
-            <div class="project-filters">
-                <button class="filter-btn active" data-filter="all">All</button>
-                <button class="filter-btn" data-filter="bathroom">Bathroom</button>
-                <button class="filter-btn" data-filter="kitchen">Kitchen</button>
-                <button class="filter-btn" data-filter="shopfitting">Commercial</button>
-                <button class="filter-btn" data-filter="outdoor">Outdoor</button>
+            <!-- Bathroom -->
+            <div class="category-row">
+                <h3 class="category-label">Bathroom Renovations</h3>
+                <div class="category-carousel">
+                    <div class="project-card">
+                        <img src="/images/projects/enhanced/11-bathroom-after-marble.jpg" alt="Contemporary bathroom renovation" loading="lazy">
+                        <div class="project-info">
+                            <h3>Contemporary Bathroom</h3>
+                            <p>Large-format tiling, custom vanity and matte black fixtures.</p>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <img src="/images/projects/enhanced/file_131---18c28ffa-32c1-41dc-9003-efbf839002b2.jpg" alt="Double vanity ensuite" loading="lazy">
+                        <div class="project-info">
+                            <h3>Double Vanity Ensuite</h3>
+                            <p>Stone-look tiling, twin basins and frameless shower screen.</p>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <img src="/images/projects/enhanced/ai-539572_0.jpg" alt="Minimalist white bathroom" loading="lazy">
+                        <div class="project-info">
+                            <h3>Minimalist White Bathroom</h3>
+                            <p>Floating vanity, round mirror and matte black tapware.</p>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <img src="/images/projects/enhanced/ai-539574_0.jpg" alt="Luxury marble ensuite" loading="lazy">
+                        <div class="project-info">
+                            <h3>Luxury Marble Ensuite</h3>
+                            <p>Floor-to-ceiling marble, brass tapware and LED mirror lighting.</p>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <img src="/images/projects/enhanced/ai-539579_0.jpg" alt="Ensuite with freestanding bath" loading="lazy">
+                        <div class="project-info">
+                            <h3>Freestanding Bath Ensuite</h3>
+                            <p>Double vanity, freestanding bath and garden views.</p>
+                        </div>
+                    </div>
+                </div>
             </div>
 
-            <div class="projects-grid projects-grid-curated">
-                <div class="project-card" data-category="bathroom">
-                    <img src="/images/projects/enhanced/11-bathroom-after-marble.jpg" alt="Contemporary bathroom renovation with large-format tiles and black fixtures" loading="lazy">
-                    <div class="project-info">
-                        <span class="project-badge">Bathroom Renovation</span>
-                        <h3>Contemporary Bathroom Renovation</h3>
-                        <p>Large-format tiling, custom vanity and matte black fixtures for a clean, modern finish.</p>
+            <!-- Kitchen -->
+            <div class="category-row">
+                <h3 class="category-label">Kitchen Renovations</h3>
+                <div class="category-carousel">
+                    <div class="project-card">
+                        <img src="/images/projects/enhanced/ai-539576_0.jpg" alt="Modern kitchen renovation" loading="lazy">
+                        <div class="project-info">
+                            <h3>Modern Kitchen</h3>
+                            <p>Charcoal cabinetry, stone benchtop and matte black tapware.</p>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <img src="/images/projects/enhanced/ai-539577_0.jpg" alt="Classic white kitchen" loading="lazy">
+                        <div class="project-info">
+                            <h3>Classic White Kitchen</h3>
+                            <p>Shaker cabinets, stone island bench and subway tile splashback.</p>
+                        </div>
                     </div>
                 </div>
-                <div class="project-card" data-category="bathroom">
-                    <img src="/images/projects/enhanced/file_131---18c28ffa-32c1-41dc-9003-efbf839002b2.jpg" alt="Double vanity bathroom with frameless shower screen" loading="lazy">
-                    <div class="project-info">
-                        <span class="project-badge">Bathroom Renovation</span>
-                        <h3>Double Vanity Ensuite</h3>
-                        <p>Stone-look tiling, twin basins and frameless shower screen for a premium family bathroom.</p>
+            </div>
+
+            <!-- Commercial -->
+            <div class="category-row">
+                <h3 class="category-label">Commercial Fitouts</h3>
+                <div class="category-carousel">
+                    <div class="project-card">
+                        <img src="/images/projects/enhanced/file_172---fa09f20a-820c-400b-ba40-1809dfed3846.jpg" alt="Sushi Hub shop fit-out" loading="lazy">
+                        <div class="project-info">
+                            <h3>Sushi Hub — Joinery & Fitout</h3>
+                            <p>Feature battens, joinery and carpentry for a food tenancy.</p>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <img src="/images/projects/enhanced/13-meetfresh-shopfit-complete.jpg" alt="Meet Fresh shop fit-out" loading="lazy">
+                        <div class="project-info">
+                            <h3>Meet Fresh — Joinery Works</h3>
+                            <p>Joinery and carpentry for a food and beverage tenancy.</p>
+                        </div>
                     </div>
                 </div>
-                <div class="project-card" data-category="kitchen">
-                    <img src="/images/projects/enhanced/ai-539576_0.jpg" alt="Modern kitchen renovation with black tapware and stone benchtop" loading="lazy">
-                    <div class="project-info">
-                        <span class="project-badge">Kitchen Renovation</span>
-                        <h3>Modern Kitchen Renovation</h3>
-                        <p>Charcoal cabinetry, stone benchtop, matte black tapware and pendant lighting for a sleek, contemporary finish.</p>
+            </div>
+
+            <!-- Outdoor -->
+            <div class="category-row">
+                <h3 class="category-label">Outdoor Works</h3>
+                <div class="category-carousel">
+                    <div class="project-card">
+                        <img src="/images/projects/enhanced/file_145---ffc13214-607d-4e44-8c7c-9e3370bcc622.jpg" alt="Poolside deck" loading="lazy">
+                        <div class="project-info">
+                            <h3>Poolside Deck & Entertaining</h3>
+                            <p>Expansive decking, glass balustrades and poolside finish.</p>
+                        </div>
                     </div>
-                </div>
-                <div class="project-card" data-category="kitchen">
-                    <img src="/images/projects/enhanced/ai-539577_0.jpg" alt="Classic white kitchen with island bench" loading="lazy">
-                    <div class="project-info">
-                        <span class="project-badge">Kitchen Renovation</span>
-                        <h3>Classic White Kitchen</h3>
-                        <p>White shaker cabinets, stone island bench, subway tile splashback and gold tapware for a timeless family kitchen.</p>
-                    </div>
-                </div>
-                <div class="project-card" data-category="kitchen">
-                    <img src="/images/projects/enhanced/ai-539578_0.jpg" alt="Dark modern kitchen with stone benchtop" loading="lazy">
-                    <div class="project-info">
-                        <span class="project-badge">Kitchen Renovation</span>
-                        <h3>Contemporary Dark Kitchen</h3>
-                        <p>Full-height dark cabinetry, waterfall stone benchtop and integrated appliances for a high-end modern look.</p>
-                    </div>
-                </div>
-                <div class="project-card" data-category="bathroom">
-                    <img src="/images/projects/enhanced/ai-539572_0.jpg" alt="Minimalist white bathroom renovation" loading="lazy">
-                    <div class="project-info">
-                        <span class="project-badge">Bathroom Renovation</span>
-                        <h3>Minimalist White Bathroom</h3>
-                        <p>Clean lines, floating vanity, round mirror and matte black tapware for a simple, modern everyday bathroom.</p>
-                    </div>
-                </div>
-                <div class="project-card" data-category="bathroom">
-                    <img src="/images/projects/enhanced/ai-539574_0.jpg" alt="Luxury marble bathroom with gold tapware" loading="lazy">
-                    <div class="project-info">
-                        <span class="project-badge">Bathroom Renovation</span>
-                        <h3>Luxury Marble Ensuite</h3>
-                        <p>Floor-to-ceiling marble tiles, brass tapware, LED mirror lighting and a walk-in shower for a premium finish.</p>
-                    </div>
-                </div>
-                <div class="project-card" data-category="bathroom">
-                    <img src="/images/projects/enhanced/ai-539579_0.jpg" alt="Luxury ensuite with freestanding bath" loading="lazy">
-                    <div class="project-info">
-                        <span class="project-badge">Bathroom Renovation</span>
-                        <h3>Luxury Ensuite with Freestanding Bath</h3>
-                        <p>Double vanity, freestanding bath, frameless shower and garden views — a complete master ensuite transformation.</p>
-                    </div>
-                </div>
-                <div class="project-card" data-category="shopfitting">
-                    <img src="/images/projects/enhanced/file_172---fa09f20a-820c-400b-ba40-1809dfed3846.jpg" alt="Sushi Hub shop fit-out with illuminated signage" loading="lazy">
-                    <div class="project-info">
-                        <span class="project-badge">Commercial Joinery</span>
-                        <h3>Sushi Hub — Joinery & Fitout Carpentry</h3>
-                        <p>Feature battens, joinery installation and coordinated carpentry works for a food tenancy in an operating centre.</p>
-                    </div>
-                </div>
-                <div class="project-card" data-category="shopfitting">
-                    <img src="/images/projects/enhanced/13-meetfresh-shopfit-complete.jpg" alt="Meet Fresh shop fit-out complete" loading="lazy">
-                    <div class="project-info">
-                        <span class="project-badge">Commercial Joinery</span>
-                        <h3>Meet Fresh — Joinery Works</h3>
-                        <p>Joinery installation and carpentry works for a food and beverage tenancy, delivered as part of the commercial fitout scope.</p>
-                    </div>
-                </div>
-                <div class="project-card" data-category="outdoor">
-                    <img src="/images/projects/enhanced/file_145---ffc13214-607d-4e44-8c7c-9e3370bcc622.jpg" alt="Poolside deck and outdoor entertaining area" loading="lazy">
-                    <div class="project-info">
-                        <span class="project-badge">Outdoor Works</span>
-                        <h3>Poolside Deck & Entertaining Area</h3>
-                        <p>Outdoor entertaining upgrade with expansive decking, glass balustrades and a clean poolside finish.</p>
-                    </div>
-                </div>
-                <div class="project-card" data-category="outdoor">
-                    <img src="/images/projects/enhanced/27-deck-after-hardwood.jpg" alt="Restored hardwood deck" loading="lazy">
-                    <div class="project-info">
-                        <span class="project-badge">Outdoor Works</span>
-                        <h3>Hardwood Deck Rebuild</h3>
-                        <p>Timber deck replacement with hardwood boards, new bearers and a finish built for daily outdoor use.</p>
+                    <div class="project-card">
+                        <img src="/images/projects/enhanced/27-deck-after-hardwood.jpg" alt="Hardwood deck rebuild" loading="lazy">
+                        <div class="project-info">
+                            <h3>Hardwood Deck Rebuild</h3>
+                            <p>Timber deck replacement with hardwood boards and new bearers.</p>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -680,8 +688,6 @@
         </div>
     </footer>
 
-    <!-- Language Toggle (top-right) -->
-    <button class="lang-toggle" id="langToggle" aria-label="Switch language">中文</button>
 
     <!-- Quick Access FAB (top-right) -->
     <div class="fab-wrapper" id="fabWrapper">
