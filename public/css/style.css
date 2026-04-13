@@ -402,6 +402,7 @@ body {
 /* === Sections === */
 .section {
     padding: 100px 0;
+    background: var(--bg);
 }
 
 .section-dark {
