@@ -1,5 +1,20 @@
 // SC Buildworks — Main JS
 
+// Service card image slideshow
+document.addEventListener('DOMContentLoaded', () => {
+    document.querySelectorAll('.svc-img-wrap').forEach(wrap => {
+        const imgs = wrap.querySelectorAll('img');
+        if (imgs.length <= 1) { if (imgs[0]) imgs[0].classList.add('active'); return; }
+        let current = 0;
+        imgs[0].classList.add('active');
+        setInterval(() => {
+            imgs[current].classList.remove('active');
+            current = (current + 1) % imgs.length;
+            imgs[current].classList.add('active');
+        }, 3500);
+    });
+});
+
 // Navbar scroll effect
 const navbar = document.getElementById('navbar');
 window.addEventListener('scroll', () => {
@@ -9,18 +24,26 @@ window.addEventListener('scroll', () => {
 // Mobile menu toggle
 const navToggle = document.getElementById('navToggle');
 const navLinks = document.getElementById('navLinks');
+const navOverlay = document.getElementById('navOverlay');
+
+function closeNav() {
+    navLinks.classList.remove('active');
+    navToggle.classList.remove('active');
+    if (navOverlay) navOverlay.classList.remove('active');
+}
 
 navToggle.addEventListener('click', () => {
-    navLinks.classList.toggle('active');
+    const isOpen = navLinks.classList.toggle('active');
     navToggle.classList.toggle('active');
+    if (navOverlay) navOverlay.classList.toggle('active', isOpen);
 });
+
+// Close on overlay tap
+if (navOverlay) navOverlay.addEventListener('click', closeNav);
 
 // Close mobile menu on link click
 navLinks.querySelectorAll('a').forEach(link => {
-    link.addEventListener('click', () => {
-        navLinks.classList.remove('active');
-        navToggle.classList.remove('active');
-    });
+    link.addEventListener('click', closeNav);
 });
 
 // Project filter
@@ -44,24 +67,18 @@ filterBtns.forEach(btn => {
     });
 });
 
-// Scroll animations (Intersection Observer)
-const observerOptions = {
-    threshold: 0.1,
-    rootMargin: '0px 0px -50px 0px'
-};
-
-const observer = new IntersectionObserver((entries) => {
+// Scroll reveal animations
+const revealObserver = new IntersectionObserver((entries) => {
     entries.forEach(entry => {
         if (entry.isIntersecting) {
-            entry.target.classList.add('animate-in');
-            observer.unobserve(entry.target);
+            entry.target.classList.add('visible');
+            revealObserver.unobserve(entry.target);
         }
     });
-}, observerOptions);
+}, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
 
-document.querySelectorAll('.service-card, .project-card, .about-grid, .contact-grid, .estimate-card, .estimate-intro').forEach(el => {
-    el.style.opacity = '0';
-    observer.observe(el);
+document.querySelectorAll('.reveal, .reveal-left, .reveal-right, .reveal-scale').forEach(el => {
+    revealObserver.observe(el);
 });
 
 // Smooth scroll for anchor links
@@ -76,27 +93,6 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
         }
     });
 });
-
-// Quick Access FAB toggle
-const fabToggle = document.getElementById('fabToggle');
-const fabWrapper = document.getElementById('fabWrapper');
-if (fabToggle && fabWrapper) {
-    fabToggle.addEventListener('click', () => {
-        fabWrapper.classList.toggle('open');
-    });
-    // Close FAB when clicking a menu item
-    fabWrapper.querySelectorAll('.fab-item').forEach(item => {
-        item.addEventListener('click', () => {
-            fabWrapper.classList.remove('open');
-        });
-    });
-    // Close FAB when clicking outside
-    document.addEventListener('click', (e) => {
-        if (!fabWrapper.contains(e.target)) {
-            fabWrapper.classList.remove('open');
-        }
-    });
-}
 
 // Contact form — Netlify Forms submission
 const form = document.getElementById('contactForm');

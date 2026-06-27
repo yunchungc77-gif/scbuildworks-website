@@ -12,24 +12,35 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="/css/v4.css">
+    <!-- Google Analytics 4 -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-SFLNSRC8TC"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-SFLNSRC8TC');
+    </script>
 </head>
 <body>
-    <nav class="navbar scrolled" id="navbar">
+    <nav class="navbar" id="navbar">
         <div class="container nav-container">
             <a href="/index.html#home" class="nav-logo">
-                <img src="/images/brand/logo.png" alt="SC Buildworks Logo" class="logo-img">
+                <img src="/images/brand/logo.png" alt="SC Buildworks" class="logo-img">
             </a>
-            <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
-                <span></span><span></span><span></span>
-            </button>
+            <div class="nav-right">
+                <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+            <div class="nav-overlay" id="navOverlay"></div>
             <ul class="nav-links" id="navLinks">
-                <li><a href="/index.html#home">Home</a></li>
                 <li><a href="/index.html#services">Services</a></li>
-                <li><a href="/index.html#bathroom-estimate">Estimate</a></li>
                 <li><a href="/index.html#projects">Projects</a></li>
                 <li><a href="/gallery.html">Gallery</a></li>
                 <li><a href="/index.html#about">About</a></li>
-                <li><a href="/index.html#contact" class="btn btn-nav">Get a Quote</a></li>
+                <li><a href="tel:0401390677">Call Us</a></li>
+                <li><a href="/quote.html" class="btn-nav-cta">Get a Free Quote</a></li>
             </ul>
         </div>
     </nav>
@@ -37,8 +48,8 @@
     <section class="page-hero page-hero--gallery">
         <div class="page-hero-overlay"></div>
         <div class="container page-hero-content">
-            <p class="page-hero-kicker">Project Gallery</p>
-            <h1 class="page-hero-title">A broader look at our project work.</h1>
+            <p class="page-hero-kicker">Our Work</p>
+            <h1 class="page-hero-title">Project Gallery</h1>
             <p class="page-hero-subtitle">This page holds the larger photo archive so the homepage can stay tighter. Browse finished bathrooms, commercial fit-outs, outdoor works and site details in one place.</p>
             <div class="page-hero-stats">
                 <span>Bathrooms</span>
@@ -82,22 +93,25 @@
 
     <footer class="footer">
         <div class="container">
-            <div class="footer-content">
+            <div class="footer-top">
                 <div class="footer-brand">
                     <img src="/images/brand/logo.png" alt="SC Buildworks" class="footer-logo">
                     <p>Solid Craftsmanship. Superior Construction.</p>
                 </div>
-                <div class="footer-links">
-                    <a href="/index.html#home">Home</a>
+                <nav class="footer-nav">
                     <a href="/index.html#services">Services</a>
                     <a href="/index.html#projects">Projects</a>
                     <a href="/gallery.html">Gallery</a>
                     <a href="/index.html#about">About</a>
                     <a href="/index.html#contact">Contact</a>
-                </div>
+                    <a href="https://www.instagram.com/sc_buildworks/" target="_blank" rel="noopener">Instagram</a>
+                </nav>
             </div>
             <div class="footer-bottom">
-                <p>&copy; 2025 SC Buildworks Pty Ltd. All rights reserved. | ABN registered | QBCC Licensed</p>
+                <p>SC Buildworks — Brisbane &amp; Gold Coast bathroom renovations, commercial fit-outs and residential upgrades.</p>
+                <p>Servicing Brisbane, Gold Coast, Logan, Ipswich and surrounding areas.</p>
+                <p>&copy; 2026 SC Buildworks Pty Ltd. All rights reserved. | QBCC Licensed Builder — Individual Lic. 15533221 | SC Buildworks Pty Ltd QBCC 15535019 | ABN Registered | Fully Insured</p>
+                <p style="font-size:11px;opacity:0.6;margin-top:8px;">Some images on this website are for illustrative purposes only and may not represent actual completed projects.</p>
             </div>
         </div>
     </footer>
@@ -105,5 +119,6 @@
     <script src="/js/main.js"></script>
     <script src="/js/gallery-data.js"></script>
     <script src="/js/gallery.js"></script>
+    <script src="/js/fab.js"></script>
 </body>
 </html>
