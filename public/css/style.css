@@ -2,9 +2,9 @@
 
 :root {
     --primary: #14181f;
-    --secondary: #b88d43;
+    --secondary: #d4a51e;
     --accent: #7f8d92;
-    --gold: #c8a15a;
+    --gold: #d4a51e;
     --text: #23262d;
     --text-light: #66635e;
     --bg: #f7f4ee;
@@ -769,7 +769,7 @@ body {
 }
 
 .page-hero--gallery {
-    background-image: url('/images/projects/enhanced/file_166---98b4a085-1e25-4f44-b560-6228085a7ac6.jpg');
+    background-image: url('/images/projects/enhanced/gallery-hero.jpg');
 }
 
 .page-hero-overlay {

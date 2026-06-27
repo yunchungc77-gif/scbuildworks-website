@@ -4,7 +4,9 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "dev": "node node_modules/live-server/live-server.js public --host=127.0.0.1 --port=4173 --no-browser",
+    "preview": "node node_modules/live-server/live-server.js public --host=127.0.0.1 --port=4173 --no-browser",
+    "test": "node --check public/js/main.js && node --check public/js/fab.js && node --check public/js/gallery-data.js && node --check public/js/gallery.js"
   },
   "keywords": [],
   "author": "",

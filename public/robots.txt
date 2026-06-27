@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://scbuildworks.com.au/sitemap.xml
